@@ -1,6 +1,6 @@
 # Terra Atlas
 
-Ứng dụng web khám phá địa cầu với giao diện tiếng Việt. Người dùng có thể xoay quả địa cầu, tìm quốc gia hoặc đại dương, xem thông tin cơ bản và phóng to vị trí trên bản đồ.
+Ứng dụng web khám phá địa cầu với giao diện tiếng Việt. Người dùng có thể xoay quả địa cầu, tìm quốc gia hoặc đại dương, xem thông tin cơ bản, điểm đến du lịch gợi ý và phóng to vị trí trên bản đồ.
 
 ## Chạy ứng dụng
 
@@ -41,7 +41,7 @@ Thay `YOUR-USERNAME` bằng tên tài khoản GitHub của bạn. Nếu đã t�
 ## Hình ảnh và dữ liệu
 
 - `assets/earth-atlas-texture.png` là hình bề mặt địa cầu minh họa riêng được tạo cho Terra Atlas theo cảm hứng từ ảnh tham khảo. Hình không chứa chữ hoặc đường biên chính trị để tránh nhầm lẫn với ranh giới thực tế.
-- Ranh giới quốc gia được tải từ GeoJSON Natural Earth; thông tin quốc gia (tên, thủ đô, tiền tệ, ngôn ngữ, diện tích) lấy từ bộ dữ liệu mở mledoze/countries; dân số dùng ước tính Natural Earth. Lá cờ tải từ FlagCDN. Ứng dụng cần Internet để lấy thư viện, dữ liệu bản đồ và hình lá cờ.
+- Ranh giới quốc gia được tải từ GeoJSON Natural Earth; thông tin quốc gia (tên, thủ đô, tiền tệ, ngôn ngữ, diện tích) lấy từ bộ dữ liệu mở mledoze/countries; dân số dùng ước tính Natural Earth. Điểm đến được biên tập sẵn cho một số quốc gia thường tìm kiếm; các quốc gia khác được tra từ Wikipedia, kèm liên kết Google Maps dự phòng. Lá cờ tải từ FlagCDN. Ứng dụng cần Internet để lấy thư viện, dữ liệu bản đồ, điểm đến và hình lá cờ.
 - Thư viện quả địa cầu được tải qua CDN.
 
 ## Có thể hoàn thiện tiếp
