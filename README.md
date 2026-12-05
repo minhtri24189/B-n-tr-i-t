@@ -1,6 +1,6 @@
 # Terra Atlas
 
-Ứng dụng web khám phá địa cầu với giao diện tiếng Việt. Người dùng có thể xoay quả địa cầu, tìm quốc gia hoặc đại dương, xem thông tin cơ bản, điểm đến du lịch, linh vật minh họa và lá cờ chuyển động.
+Ứng dụng web khám phá địa cầu với giao diện tiếng Việt. Người dùng có thể xoay quả địa cầu, tìm quốc gia hoặc đại dương, xem thông tin cơ bản, điểm đến du lịch, linh vật minh họa, mô hình địa hình 3D theo biên giới quốc gia và lá cờ vẫy mềm mại.
 
 ## Chạy ứng dụng
 
@@ -35,12 +35,12 @@ Thay `YOUR-USERNAME` bằng tên tài khoản GitHub của bạn. Nếu đã t�
 ├── README.md
 ├── .nojekyll
 └── assets/
-    └── earth-atlas-texture.png
+    ├── earth-atlas-texture.png`r`n    └── terrain-relief-texture.jpg
 ```
 
 ## Hình ảnh và dữ liệu
 
-- `assets/earth-atlas-texture.png` là hình bề mặt địa cầu minh họa riêng được tạo cho Terra Atlas theo cảm hứng từ ảnh tham khảo. Hình không chứa chữ hoặc đường biên chính trị để tránh nhầm lẫn với ranh giới thực tế.
+- `assets/earth-atlas-texture.png` là hình bề mặt địa cầu minh họa riêng được tạo cho Terra Atlas theo cảm hứng từ ảnh tham khảo. Hình không chứa chữ hoặc đường biên chính trị để tránh nhầm lẫn với ranh giới thực tế.`r`n- `assets/terrain-relief-texture.jpg` tạo bề mặt cho mô hình 3D thu nhỏ; đường biên và hình dạng mô hình được lấy động từ dữ liệu GeoJSON của quốc gia đang chọn.
 - Ranh giới quốc gia được tải từ GeoJSON Natural Earth; thông tin quốc gia (tên, thủ đô, tiền tệ, ngôn ngữ, diện tích) lấy từ bộ dữ liệu mở mledoze/countries; dân số dùng ước tính Natural Earth. Linh vật được biên tập cho các quốc gia thường tìm kiếm; quốc gia khác dùng biểu tượng đại diện theo khu vực. Điểm đến được biên tập sẵn cho một số quốc gia thường tìm kiếm; các quốc gia khác được tra từ Wikipedia, kèm liên kết Google Maps dự phòng. Lá cờ tải từ FlagCDN. Ứng dụng cần Internet để lấy thư viện, dữ liệu bản đồ, điểm đến và hình lá cờ.
 - Thư viện quả địa cầu được tải qua CDN.
 
