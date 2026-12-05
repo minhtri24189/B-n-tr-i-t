@@ -41,7 +41,7 @@ Thay `YOUR-USERNAME` bằng tên tài khoản GitHub của bạn. Nếu đã t�
 ## Hình ảnh và dữ liệu
 
 - `assets/earth-atlas-texture.png` là hình bề mặt địa cầu minh họa riêng được tạo cho Terra Atlas theo cảm hứng từ ảnh tham khảo. Hình không chứa chữ hoặc đường biên chính trị để tránh nhầm lẫn với ranh giới thực tế.
-- Ranh giới quốc gia tương tác được tải dưới dạng GeoJSON; thông tin, thủ đô, cờ và số liệu quốc gia được lấy từ REST Countries. Ứng dụng cần mạng và phụ thuộc vào khả năng truy cập các dịch vụ này.
+- Ranh giới quốc gia được tải từ GeoJSON Natural Earth; thông tin quốc gia (tên, thủ đô, tiền tệ, ngôn ngữ, diện tích) lấy từ bộ dữ liệu mở mledoze/countries; dân số dùng ước tính Natural Earth. Lá cờ tải từ FlagCDN. Ứng dụng cần Internet để lấy thư viện, dữ liệu bản đồ và hình lá cờ.
 - Thư viện quả địa cầu được tải qua CDN.
 
 ## Có thể hoàn thiện tiếp
@@ -50,3 +50,4 @@ Thay `YOUR-USERNAME` bằng tên tài khoản GitHub của bạn. Nếu đã t�
 - Kiểm tra tên quốc gia giữa các bộ dữ liệu để bảo đảm chọn trên bản đồ luôn mở đúng thẻ.
 - Bổ sung nguồn tham khảo và thời điểm cập nhật cho diện tích, dân số, múi giờ và thông tin đại dương.
 - Kiểm tra giao diện trên nhiều kích cỡ màn hình và trình duyệt trước khi chia sẻ rộng rãi.
+
